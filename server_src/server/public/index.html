@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WOTask</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <header><div><p class="eyebrow">Your shared workspace</p><h1>WOTask</h1></div><span id="status">Connecting...</span></header>
+    <form id="task-form">
+      <input id="task-input" aria-label="Task title" placeholder="What needs to be done?" required maxlength="200">
+      <button type="submit">Add task</button>
+    </form>
+    <div class="summary"><span id="count"></span><span id="updated"></span></div>
+    <ul id="tasks"></ul>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
